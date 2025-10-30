@@ -59,6 +59,7 @@ def init_db():
             options TEXT,
             error TEXT,
             progress TEXT,
+            details TEXT,
             updated_at REAL NOT NULL
         )
         ''')
